@@ -4,6 +4,7 @@ namespace App\Filament\Resources\Clients\Schemas;
 
 use Filament\Forms\Components\TextInput;
 use Filament\Schemas\Schema;
+use Ysfkaya\FilamentPhoneInput\Forms\PhoneInput;
 
 class ClientForm
 {
@@ -19,9 +20,10 @@ class ClientForm
                     ->label(__('dashboard.name_ar'))
                     ->required(),
 
-                TextInput::make('phone')
+                PhoneInput::make('phone')
                     ->label(__('dashboard.phone'))
-                    ->required(),
+                    ->required()
+                    ->onlyCountries(['EG']),
 
                 TextInput::make('address')
                     ->label(__('dashboard.address'))
