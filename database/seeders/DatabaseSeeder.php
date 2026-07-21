@@ -16,11 +16,8 @@ class DatabaseSeeder extends Seeder
     {
         $this->call([
             CategorySeeder::class,
-<<<<<<< Updated upstream
-=======
             ProductSeeder::class,
             ClientSeeder::class,
->>>>>>> Stashed changes
         ]);
     }
 }
