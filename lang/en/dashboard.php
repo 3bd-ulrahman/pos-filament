@@ -14,4 +14,7 @@ return [
 
     'role' => 'Role',
     'roles' => 'Roles',
+
+    'phone' => 'Phone',
+    'address' => 'Address',
 ];

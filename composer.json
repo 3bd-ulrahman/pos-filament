@@ -12,7 +12,8 @@
         "laravel/tinker": "^3.0",
         "mcamara/laravel-localization": "^2.4",
         "santigarcor/laratrust": "^8.5",
-        "spatie/laravel-translatable": "^6.14"
+        "spatie/laravel-translatable": "^6.14",
+        "ysfkaya/filament-phone-input": "^4.2"
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",
