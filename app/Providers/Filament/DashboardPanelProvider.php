@@ -74,6 +74,7 @@ class DashboardPanelProvider extends PanelProvider
                 Authenticate::class,
             ])
             ->resourceCreatePageRedirect('index')
-            ->resourceEditPageRedirect('index');
+            ->resourceEditPageRedirect('index')
+            ->viteTheme('resources/css/filament/dashboard/theme.css');
     }
 }
